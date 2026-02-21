@@ -9,7 +9,7 @@ package lab6u1misionesespaciales;
  * Contiene los datos básicos de cualquier misión y métodos comunes.
  * Las clases hijas deberán implementar el cálculo de costo y mostrar detalles.
  * 
- * @author Juana Alexandra Contreras Mendez
+ * @author EmiR
  */
 public abstract class MisionEspacial {
 

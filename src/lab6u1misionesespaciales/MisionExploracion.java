@@ -6,7 +6,7 @@ package lab6u1misionesespaciales;
 
 /**
  *
- * @author HP
+ * @author EmiR
  */
 /**
  *

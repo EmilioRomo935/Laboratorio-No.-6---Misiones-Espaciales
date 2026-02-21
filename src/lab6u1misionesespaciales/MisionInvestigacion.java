@@ -6,7 +6,7 @@ package lab6u1misionesespaciales;
 
 /**
  *
- * @author Juana Alexandra Contreras Mendez
+ * @author EmiR
  */
 /**
  *

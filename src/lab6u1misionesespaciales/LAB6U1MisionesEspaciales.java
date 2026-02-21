@@ -8,7 +8,7 @@ import java.util.ArrayList;
 
 /**
  *
- * @author Juana Alexandra Contreras Mendez
+ * @author EmiR
  */
 public class LAB6U1MisionesEspaciales {
 
@@ -25,7 +25,7 @@ public class LAB6U1MisionesEspaciales {
         // Creación de diferentes tipos de misiones
         misiones.add(new MisionExploracion("TerraNova", 120, 1500, "Pandora", 3));
         misiones.add(new MisionColonizacion("Colonia Lunar", 60, 300000, "Luna", 50));
-        misiones.add(new MisionInvestigacion("Investiga Venus", 20, 400000, "Venus", 10, 5));
+        misiones.add(new MisionInvestigacion("Operacion Jupiter", 80, 850000, "Jupiter", 10, 5));
 
         // Recorrido de la lista para ejecutar las acciones de cada misión
         for (MisionEspacial m : misiones) {

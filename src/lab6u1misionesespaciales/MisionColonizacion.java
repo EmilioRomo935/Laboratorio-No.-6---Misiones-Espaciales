@@ -9,7 +9,7 @@ package lab6u1misionesespaciales;
  * Hereda de MisionEspacial e implementa la capacidad de autoreparación.
  * Incluye información sobre la cantidad de colonos transportados.
  * 
- * @author Juana Alexandra Contreras Mendez
+ * @author EmiR
  */
 public class MisionColonizacion extends MisionEspacial implements Autoreparable {
 
